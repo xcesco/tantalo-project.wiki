@@ -5,3 +5,4 @@
   * [[Portfolio|Portfolio]]
   * [[Strategia|Strategia]]
   * [[Asset|Asset]]
+  * [[Ticker|Ticker]]
