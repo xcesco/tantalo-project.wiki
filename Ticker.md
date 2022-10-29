@@ -1,0 +1,1 @@
+Valore di prezzo per un certo [asset](asset) piu' recente recuperato da un exchange.
