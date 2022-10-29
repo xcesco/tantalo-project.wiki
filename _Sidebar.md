@@ -4,3 +4,4 @@
 * Definizioni
   * [[Portfolio|Portfolio]]
   * [[Strategia|Strategia]]
+  * [[Asset|Asset]]
