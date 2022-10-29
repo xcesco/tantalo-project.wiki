@@ -15,4 +15,7 @@ classDiagram
     class DecisionMaking{
       
     }
+    class Strategia {
+     
+    }
 ```
