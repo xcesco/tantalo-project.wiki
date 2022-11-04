@@ -7,4 +7,4 @@
   * [[Asset|Asset]]
   * [[Ticker|Ticker]]
 * [[Stock Market APIs|Stock Market APIs]]
-  * [alphavantage.co](https://www.alphavantage.co/documentation/)
+  * [alphavantage.co](alphavantage)
